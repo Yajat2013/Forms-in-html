@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My doctor's appointment</title>
+</head>
+<body>
+    <h1>My doctor's appointment</h1>
+    <p>Please fill out the form below to schedule your appointment.</p>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="date of birth" >Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required><br><br>
+            </fieldset>
+            <fieldset>
+            <legend>Your visit</legend>
+            <label>choose your doctor:</label>
+            <select id="doctor" name="doctor" required>
+                <option value="dr_smith">Dr. Smith</option>
+                <option value="dr_jones">Dr. Jones</option>
+                <option value="dr_brown">Dr. Brown</option>
+            </select><br><br>
+            <label>why are you visiting?</label>
+            <input type="radio" name="reason" value="fever" required> Fever
+            <input type="radio" name="reason" value="cough" required> Cough
+            <input type="radio" name="reason" value="checkup" required> Check-up<br><br>
+            <label>Any note for the doctor:</label><br>
+            <textarea id="notes" name="notes"></textarea><br><br>
+
+            </fieldset>
+            <fieldset>
+            <legend>preferred date and time</legend>
+            <input type="checkbox" value="morning">morning<br>
+            <input type="checkbox" value="afternoon">afternoon<br>
+            <input type="checkbox" value="evening">evening<br><br>
+            </fieldset>
+            <input type="submit" value="Book my appointment">
+    </form>
+</body>
+</html>
